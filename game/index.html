@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turbo Tumble GP</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <div class="game-container">
+    <div id="sr-status" class="visually-hidden" aria-live="polite">Turbo Tumble GP loaded. Press Enter or Start to race.</div>
+    <canvas id="game-canvas" width="1280" height="720" tabindex="0" aria-label="Turbo Tumble GP Game Canvas"></canvas>
+    <footer class="game-footer">
+      <p id="game-hints">Controls: Arrow Keys / WASD to Steer &amp; Accelerate, Space to Drift / Boost, R to Reset</p>
+    </footer>
+  </div>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
