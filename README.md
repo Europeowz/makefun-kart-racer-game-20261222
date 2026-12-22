@@ -1,8 +1,8 @@
 # Turbo Tumble GP
 
-[![make.fun competition](https://make.fun/badge/best-kart-racer-game-20261222-1600)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
-[![make.fun rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/rank/Europeowz/makefun-kart-racer-game-20261222)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
-[![make.fun reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/reward/Europeowz/makefun-kart-racer-game-20261222)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/Europeowz/makefun-kart-racer-game-20261222/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/Europeowz/makefun-kart-racer-game-20261222/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
 
 Turbo Tumble GP is an action-packed, arcade-style kart racing game built for the web with zero external dependencies, featuring a competitive field of 8 karts racing across 2 distinct tracks over 3 high-octane laps. Players master high-speed drifting and mini-turbos, collect 4 unique tactical item boxes (such as rockets and speed boosts) to gain the upper hand, and navigate using a real-time minimap while enjoying responsive physics and a built-in WebAudio synthesizer.
 
