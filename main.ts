@@ -1,5 +1,6 @@
 import { mkdirSync, readdirSync, statSync, copyFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
 
 function ensureDirectory(dirPath: string): void {
@@ -30,7 +31,8 @@ function copyDirectoryRecursive(srcDir: string, destDir: string): void {
 }
 
 function main(): void {
-  const rootDir = process.cwd();
+  const here = fileURLToPath(new URL('.', import.meta.url));
+  const rootDir = here;
   const gameSrc = join(rootDir, 'game');
   const screenshotsSrc = join(rootDir, 'screenshots');
 
